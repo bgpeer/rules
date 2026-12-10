@@ -554,7 +554,7 @@ function main(config) {
       "direct-nameserver": ["system"],
       "default-nameserver": ["223.5.5.5", "119.29.29.29"],
       nameserver: [...CN_DNS, ...G_DNS],
-      "proxy-server-nameserver": [...new Set([...subPSN, "https://1.1.1.1/dns-query", "https://8.8.8.8/dns-query", "https://9.9.9.9/dns-query"])],
+      "proxy-server-nameserver": [...new Set([...subPSN, "https://1.1.1.1/dns-query", "https://8.8.8.8/dns-query", "https://9.9.9.9/dns-query", "https://223.5.5.5/dns-query#🎯直连"])],
       "direct-nameserver-follow-policy": true,
       // 本脚本规则集优先, 保留机场独有域名
       "nameserver-policy": Object.assign({}, subPolicy, nsPolicy),
