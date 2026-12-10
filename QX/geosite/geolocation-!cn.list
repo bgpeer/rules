@@ -439,12 +439,9 @@ HOST, ntdofifreemobile-tgc.cdn.hinet.net
 HOST, ntdofifreepc-tgc.cdn.hinet.net
 HOST, ntdofifreetv-tgc.cdn.hinet.net
 HOST, ntdofifreevcpc-tgc.cdn.hinet.net
-HOST, ntp-b.nist.gov
-HOST, ntp-c.colorado.edu
-HOST, ntp-d.nist.gov
-HOST, ntp-wwv.nist.gov
 HOST, ntp.time.nl
 HOST, ntp.ubuntu.com
+HOST, ntp.ufe.cz
 HOST, ntp0.ntp-servers.net
 HOST, ntp1.ntp-servers.net
 HOST, ntp1.time.nl
@@ -656,6 +653,7 @@ HOST, static.siege-amazon.com
 HOST, statics-marketingsites-eas-ms-com.akamaized.net
 HOST, statics-marketingsites-eus-ms-com.akamaized.net
 HOST, statics-marketingsites-wcus-ms-com.akamaized.net
+HOST, stdtime.gov.hk
 HOST, steambroadcast.akamaized.net
 HOST, steamcdn-a.akamaihd.net
 HOST, steamcloudsweden.blob.core.windows.net
@@ -698,11 +696,16 @@ HOST, time-e-wwv.nist.gov
 HOST, time.apple.com
 HOST, time.asia.apple.com
 HOST, time.aws.com
+HOST, time.chu.nrc.ca
 HOST, time.cloudflare.com
 HOST, time.euro.apple.com
 HOST, time.facebook.com
 HOST, time.google.com
+HOST, time.hko.hk
 HOST, time.nist.gov
+HOST, time.nrc.ca
+HOST, time.smg.gov.mo
+HOST, time.ufe.cz
 HOST, time.windows.com
 HOST, time1.facebook.com
 HOST, time1.google.com
@@ -748,11 +751,7 @@ HOST, ubistatic8-a.akamaihd.net
 HOST, ubistatic9-a.akamaihd.net
 HOST, ulrichsweb.serialssolutions.com
 HOST, unfiltered.adguard-dns.com
-HOST, ut1-time.colorado.edu
 HOST, ut1-wwv.nist.gov
-HOST, utcnist.colorado.edu
-HOST, utcnist2.colorado.edu
-HOST, utcnist3.colorado.edu
 HOST, uts-api.itunes.apple.com
 HOST, ve-dash-uk-live.akamaized.net
 HOST, ve-uhd-push-uk-live.akamaized.net
@@ -18079,7 +18078,6 @@ HOST-SUFFIX, ntp.se
 HOST-SUFFIX, ntp.t.ring.gr.jp
 HOST-SUFFIX, ntp.tohoku.ac.jp
 HOST-SUFFIX, ntp.tut.ac.jp
-HOST-SUFFIX, ntp.ufe.cz
 HOST-SUFFIX, ntp0.ring.gr.jp
 HOST-SUFFIX, ntp1.jst.mfeed.ad.jp
 HOST-SUFFIX, ntp1.plala.or.jp
@@ -20312,6 +20310,8 @@ HOST-SUFFIX, qwant.com
 HOST-SUFFIX, qwant.de
 HOST-SUFFIX, qwant.fr
 HOST-SUFFIX, qwant.it
+HOST-SUFFIX, qwen.ai
+HOST-SUFFIX, qwenlm.ai
 HOST-SUFFIX, qysg.cc
 HOST-SUFFIX, qysg7.buzz
 HOST-SUFFIX, qysg8.buzz
@@ -23546,7 +23546,6 @@ HOST-SUFFIX, timdir.com
 HOST-SUFFIX, time-messenger.ru
 HOST-SUFFIX, time.com
 HOST-SUFFIX, time.gov
-HOST-SUFFIX, time.nrc.ca
 HOST-SUFFIX, timefxapp.com
 HOST-SUFFIX, timelinestoryteller.com
 HOST-SUFFIX, timerbank.ru

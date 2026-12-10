@@ -143,6 +143,7 @@ IP-CIDR, 187.78.201.128/25, no-resolve
 IP-CIDR, 197.234.104.0/25, no-resolve
 IP-CIDR, 102.130.69.0/24, no-resolve
 IP-CIDR, 102.130.71.0/24, no-resolve
+IP-CIDR, 102.200.126.0/24, no-resolve
 IP-CIDR, 102.202.4.0/24, no-resolve
 IP-CIDR, 102.203.1.0/24, no-resolve
 IP-CIDR, 102.203.139.0/24, no-resolve
@@ -192,6 +193,7 @@ IP-CIDR, 160.225.54.0/24, no-resolve
 IP-CIDR, 160.225.57.0/24, no-resolve
 IP-CIDR, 160.225.9.0/24, no-resolve
 IP-CIDR, 160.225.96.0/24, no-resolve
+IP-CIDR, 160.242.24.0/24, no-resolve
 IP-CIDR, 164.137.157.0/24, no-resolve
 IP-CIDR, 164.137.54.0/24, no-resolve
 IP-CIDR, 172.111.242.0/24, no-resolve
@@ -221,7 +223,7 @@ IP-CIDR, 197.234.105.0/24, no-resolve
 IP-CIDR, 204.8.204.0/24, no-resolve
 IP-CIDR, 212.39.169.0/24, no-resolve
 IP-CIDR, 41.180.160.0/24, no-resolve
-IP-CIDR, 41.218.105.0/24, no-resolve
+IP-CIDR, 41.218.108.0/24, no-resolve
 IP-CIDR, 80.88.9.0/24, no-resolve
 IP-CIDR, 84.254.128.0/24, no-resolve
 IP-CIDR, 102.130.64.0/23, no-resolve
@@ -254,18 +256,17 @@ IP-CIDR, 160.225.48.0/23, no-resolve
 IP-CIDR, 160.225.58.0/23, no-resolve
 IP-CIDR, 160.225.6.0/23, no-resolve
 IP-CIDR, 160.225.98.0/23, no-resolve
-IP-CIDR, 160.242.24.0/23, no-resolve
 IP-CIDR, 179.64.30.0/23, no-resolve
 IP-CIDR, 179.64.32.0/23, no-resolve
 IP-CIDR, 196.216.248.0/23, no-resolve
 IP-CIDR, 196.216.60.0/23, no-resolve
 IP-CIDR, 196.249.202.0/23, no-resolve
 IP-CIDR, 197.234.106.0/23, no-resolve
-IP-CIDR, 41.218.106.0/23, no-resolve
 IP-CIDR, 57.82.52.0/23, no-resolve
 IP-CIDR, 102.200.200.0/22, no-resolve
 IP-CIDR, 102.201.200.0/22, no-resolve
 IP-CIDR, 102.201.212.0/22, no-resolve
+IP-CIDR, 102.201.224.0/22, no-resolve
 IP-CIDR, 102.201.52.0/22, no-resolve
 IP-CIDR, 102.202.0.0/22, no-resolve
 IP-CIDR, 102.202.244.0/22, no-resolve
@@ -358,7 +359,6 @@ IP-CIDR, 197.149.148.0/22, no-resolve
 IP-CIDR, 197.157.196.0/22, no-resolve
 IP-CIDR, 197.234.108.0/22, no-resolve
 IP-CIDR, 41.216.236.0/22, no-resolve
-IP-CIDR, 41.218.108.0/22, no-resolve
 IP-CIDR, 41.222.200.0/22, no-resolve
 IP-CIDR, 41.222.236.0/22, no-resolve
 IP-CIDR, 41.223.100.0/22, no-resolve
@@ -392,7 +392,6 @@ IP-CIDR, 197.148.88.0/21, no-resolve
 IP-CIDR, 197.234.96.0/21, no-resolve
 IP-CIDR, 198.138.136.0/21, no-resolve
 IP-CIDR, 38.17.72.0/21, no-resolve
-IP-CIDR, 41.218.96.0/21, no-resolve
 IP-CIDR, 41.222.248.0/21, no-resolve
 IP-CIDR, 102.203.240.0/20, no-resolve
 IP-CIDR, 102.213.96.0/20, no-resolve
@@ -524,6 +523,7 @@ IP6-CIDR, 2001:43f8:7c0::/48, no-resolve
 IP6-CIDR, 2001:43f8:9d0::/48, no-resolve
 IP6-CIDR, 2001:43f8:a80::/48, no-resolve
 IP6-CIDR, 2001:43f8:dc0::/48, no-resolve
+IP6-CIDR, 2001:43fe:b800::/48, no-resolve
 IP6-CIDR, 2001:470:282d::/48, no-resolve
 IP6-CIDR, 2001:470:3827::/48, no-resolve
 IP6-CIDR, 2001:470:5a18::/48, no-resolve
