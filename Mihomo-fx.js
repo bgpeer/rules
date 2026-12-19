@@ -31,7 +31,7 @@ const FN_SWITCHES = {
   单节点链接: true,
   自建节点: true,
   动态国家组: true,
-  其他随机组: true,
+  其他自动选择组: true,
   美国旗规范: true,
   量子加密: true,
   多路复用: false,         // 服务端没开 mux 会连不上
@@ -65,10 +65,10 @@ const PROVIDER_URLS = {
   "机场3": "#填自己机场订阅",
 };
 const PROVIDER_PROXY = "📥订阅下载"; // "📥订阅下载" 直连优先 | "DIRECT" | "🌍全球加速"
-// 订阅节点是客户端之后才拉的, 脚本运行时看不到: 动态国家组只按 config.proxies 里的节点建, 订阅节点进 🎲其他随机
+// 订阅节点是客户端之后才拉的, 脚本运行时看不到: 动态国家组只按 config.proxies 里的节点建, 订阅节点进 🎲其他自动选择
 
 // 单节点分享链接: vless / vmess / ss / trojan / hy2 / tuic / anytls / socks / http
-// 名称带国旗或地名才进对应国家组, 否则进 🎲其他随机
+// 名称带国旗或地名才进对应国家组, 否则进 🎲其他自动选择
 const LINK_TAG = "📌";     // 单节点名前缀, 如 📌¹洛杉矶
 const LINKS = [
   // 三种写法, 去掉行首 // 填入真实链接:
@@ -87,43 +87,43 @@ const PROXIES_YAML = `
 
 // 国家组: [组名, 匹配正则], 顺序即显示顺序; 英文代码带 \b 防误匹配
 const COUNTRY = [
-  ["🇭🇰香港随机",   /🇭🇰|\bHK\b|Hong|hong|香港|深港|沪港|京港/],
-  ["🇹🇼台湾随机",   /🇹🇼|\bTW\b|\bTWN\b|Taiwan|Taipei|台湾|台灣|台北/],
-  ["🇯🇵日本随机",   /🇯🇵|\bJP\b|Japan|japan|Tokyo|东京|大阪|日本/],
-  ["🇸🇬新加坡随机", /🇸🇬|\bSG\b|Singapore|singapore|新加坡|狮城/],
-  ["🇰🇷韩国随机",   /🇰🇷|\bKR\b|Korea|korea|韩国|首尔/],
-  ["🇺🇸美国随机",   /🇺🇸|\bUS\b|\bUSA\b|America|美国|洛杉矶|纽约|西雅图|圣何塞|硅谷/],
-  ["🇬🇧英国随机",   /🇬🇧|\bUK\b|\bGB\b|England|Britain|London|英国|伦敦/],
-  ["🇩🇪德国随机",   /🇩🇪|\bDE\b|Germany|German|Frankfurt|德国|法兰克福/],
-  ["🇳🇱荷兰随机",   /🇳🇱|\bNL\b|Netherlands|Holland|Amsterdam|荷兰|阿姆斯特丹/],
-  ["🇫🇷法国随机",   /🇫🇷|\bFR\b|France|Paris|法国|巴黎/],
-  ["🇨🇦加拿大随机",  /🇨🇦|\bCA\b|Canada|加拿大|多伦多/],
-  ["🇦🇺澳洲随机",    /🇦🇺|\bAU\b|Australia|Sydney|澳大利亚|悉尼/],
-  ["🇷🇺俄罗斯随机",  /🇷🇺|\bRU\b|Russia|Moscow|俄罗斯|莫斯科/],
-  ["🇮🇳印度随机",    /🇮🇳|India|india|Mumbai|Bombay|Delhi|Bangalore|Bengaluru|Chennai|印度|孟买|新德里|班加罗尔/],
-  ["🇻🇳越南随机",    /🇻🇳|Vietnam|vietnam|Hanoi|Saigon|越南|河内|胡志明|西贡/],
-  ["🇲🇾马来西亚随机", /🇲🇾|Malaysia|malaysia|KualaLumpur|Kuala|马来|吉隆坡/],
-  ["🇹🇭泰国随机",    /🇹🇭|\bTH\b|Thailand|thailand|Bangkok|泰国|曼谷/],
-  ["🇮🇩印尼随机",    /🇮🇩|Indonesia|indonesia|Jakarta|印尼|印度尼西亚|雅加达/],
-  ["🇵🇭菲律宾随机",  /🇵🇭|\bPH\b|Philippines|philippines|Manila|菲律宾|马尼拉/],
-  ["🇹🇷土耳其随机",  /🇹🇷|Turkey|turkey|Türkiye|Istanbul|土耳其|伊斯坦布尔/],
-  ["🇦🇪阿联酋随机",  /🇦🇪|\bUAE\b|Emirates|Dubai|阿联酋|迪拜|阿布扎比/],
-  ["🇧🇷巴西随机",    /🇧🇷|\bBR\b|Brazil|brazil|Brasil|SaoPaulo|巴西|圣保罗/],
-  ["🇦🇷阿根廷随机",  /🇦🇷|\bAR\b|Argentina|argentina|阿根廷|布宜诺斯艾利斯/],
+  ["🇭🇰香港自动选择",   /🇭🇰|\bHK\b|Hong|hong|香港|深港|沪港|京港/],
+  ["🇹🇼台湾自动选择",   /🇹🇼|\bTW\b|\bTWN\b|Taiwan|Taipei|台湾|台灣|台北/],
+  ["🇯🇵日本自动选择",   /🇯🇵|\bJP\b|Japan|japan|Tokyo|东京|大阪|日本/],
+  ["🇸🇬新加坡自动选择", /🇸🇬|\bSG\b|Singapore|singapore|新加坡|狮城/],
+  ["🇰🇷韩国自动选择",   /🇰🇷|\bKR\b|Korea|korea|韩国|首尔/],
+  ["🇺🇸美国自动选择",   /🇺🇸|\bUS\b|\bUSA\b|America|美国|洛杉矶|纽约|西雅图|圣何塞|硅谷/],
+  ["🇬🇧英国自动选择",   /🇬🇧|\bUK\b|\bGB\b|England|Britain|London|英国|伦敦/],
+  ["🇩🇪德国自动选择",   /🇩🇪|\bDE\b|Germany|German|Frankfurt|德国|法兰克福/],
+  ["🇳🇱荷兰自动选择",   /🇳🇱|\bNL\b|Netherlands|Holland|Amsterdam|荷兰|阿姆斯特丹/],
+  ["🇫🇷法国自动选择",   /🇫🇷|\bFR\b|France|Paris|法国|巴黎/],
+  ["🇨🇦加拿大自动选择",  /🇨🇦|\bCA\b|Canada|加拿大|多伦多/],
+  ["🇦🇺澳洲自动选择",    /🇦🇺|\bAU\b|Australia|Sydney|澳大利亚|悉尼/],
+  ["🇷🇺俄罗斯自动选择",  /🇷🇺|\bRU\b|Russia|Moscow|俄罗斯|莫斯科/],
+  ["🇮🇳印度自动选择",    /🇮🇳|India|india|Mumbai|Bombay|Delhi|Bangalore|Bengaluru|Chennai|印度|孟买|新德里|班加罗尔/],
+  ["🇻🇳越南自动选择",    /🇻🇳|Vietnam|vietnam|Hanoi|Saigon|越南|河内|胡志明|西贡/],
+  ["🇲🇾马来西亚自动选择", /🇲🇾|Malaysia|malaysia|KualaLumpur|Kuala|马来|吉隆坡/],
+  ["🇹🇭泰国自动选择",    /🇹🇭|\bTH\b|Thailand|thailand|Bangkok|泰国|曼谷/],
+  ["🇮🇩印尼自动选择",    /🇮🇩|Indonesia|indonesia|Jakarta|印尼|印度尼西亚|雅加达/],
+  ["🇵🇭菲律宾自动选择",  /🇵🇭|\bPH\b|Philippines|philippines|Manila|菲律宾|马尼拉/],
+  ["🇹🇷土耳其自动选择",  /🇹🇷|Turkey|turkey|Türkiye|Istanbul|土耳其|伊斯坦布尔/],
+  ["🇦🇪阿联酋自动选择",  /🇦🇪|\bUAE\b|Emirates|Dubai|阿联酋|迪拜|阿布扎比/],
+  ["🇧🇷巴西自动选择",    /🇧🇷|\bBR\b|Brazil|brazil|Brasil|SaoPaulo|巴西|圣保罗/],
+  ["🇦🇷阿根廷自动选择",  /🇦🇷|\bAR\b|Argentina|argentina|阿根廷|布宜诺斯艾利斯/],
 ];
 
-// 中国节点: 归入 🎯直连 与隐藏的 🇨🇳中国随机, 不进出国组
-const CN_GROUP = "🇨🇳中国随机";
+// 中国节点: 归入 🎯直连 与隐藏的 🇨🇳中国自动选择, 不进出国组
+const CN_GROUP = "🇨🇳中国自动选择";
 const CN_PAT = /🇨🇳|\bCN\b|\bcn\b|中国大陆/;
 const CN_TEST_URL = "http://connect.rom.miui.com/generate_204";   // 国内测速地址
 
 // 自定义国家组 (同名替代动态组, 固定建; 机场订阅的地区写在这), 去掉 // 后填写
 // 组名在上面 COUNTRY 表里的可只写组名, 自动用表里的正则; 表里没有的必须写正则, 否则跳过
 const CUSTOM_RANDOM = [
-  // ["🇯🇵日本随机"],                                    // 只写组名: 用 COUNTRY 表里的正则
-  // ["🇺🇸美国随机", /\bUS\b|\bUSA\b|🇺🇸|美国|洛杉矶/],   // 同名: 替代动态组
-  // ["🇰🇷韩国随机", /\bKR\b|🇰🇷|韩国|首尔/],
-  // ["🏠家宽随机",   /家宽|住宅|ISP/],                    // 新名: 新增一组 (必须写正则)
+  // ["🇯🇵日本自动选择"],                                    // 只写组名: 用 COUNTRY 表里的正则
+  // ["🇺🇸美国自动选择", /\bUS\b|\bUSA\b|🇺🇸|美国|洛杉矶/],   // 同名: 替代动态组
+  // ["🇰🇷韩国自动选择", /\bKR\b|🇰🇷|韩国|首尔/],
+  // ["🏠家宽自动选择",   /家宽|住宅|ISP/],                    // 新名: 新增一组 (必须写正则)
 ];
 
 // 规则集下载通道 + 本地缓存路径
@@ -234,7 +234,7 @@ function main(config) {
   const {
     DNS配置: setDNS, 域名嗅探: setSniffer, TUN网卡: setTun, Geo数据库: setGeo, 客户端参数: setClientOpts,
     机场订阅: useProviders, 单节点链接: useLinks, 自建节点: useProxies,
-    动态国家组: autoCountry, 其他随机组: otherGroup, 链式代理: CHAIN, 严格链式: CHAIN_STRICT,
+    动态国家组: autoCountry, 其他自动选择组: otherGroup, 链式代理: CHAIN, 严格链式: CHAIN_STRICT,
     美国旗规范: fixUSFlag, 量子加密: MLKEM_OK, 多路复用: SMUX_FILL, 广告拦截: ADBLOCK,
   } = ruleOptionsEnable;
   // 面板: 关 | 仅本机 | 局域网
@@ -322,7 +322,7 @@ function main(config) {
   // 2.2) 中国节点: 命中 CN_PAT 且不含其它国家标记
   const OTHER_CC_PAT = COUNTRY.map(function (c) { return c[1].source; }).join("|");
   const OTHER_CC_RE = new RegExp(OTHER_CC_PAT);
-  // cnSeen: 扫到中国节点才建 🇨🇳中国随机 (空组会报错)
+  // cnSeen: 扫到中国节点才建 🇨🇳中国自动选择 (空组会报错)
   // hasCN: 扫到或开了机场订阅 → 🎯直连 收中国节点
   // CN_EXACT: 中国节点名精确正则, 出国组用它排除
   const cnNames = proxies.filter(function (p) { return p && p.name && CN_PAT.test(p.name) && !OTHER_CC_RE.test(p.name); })
@@ -331,8 +331,8 @@ function main(config) {
   const cnSeen = customNames.indexOf(CN_GROUP) === -1 && cnNames.length > 0;
   const hasCN = cnSeen || useProviders;
 
-  // 2.5) 漏网节点 (不属于任何已建的国家组) → 🎲其他随机
-  // 只排除建了组的地区: 没建组的 (节点不够数 / 订阅里的冷门地区) 进 🎲其他随机, 不然哪个国家组都不收
+  // 2.5) 漏网节点 (不属于任何已建的国家组) → 🎲其他自动选择
+  // 只排除建了组的地区: 没建组的 (节点不够数 / 订阅里的冷门地区) 进 🎲其他自动选择, 不然哪个国家组都不收
   const ALL_PAT = custom.map(function (c) { return c[1].source; })
     .concat(present.map(function (c) { return c[1].source; }))
     .concat(CN_EXACT ? [CN_EXACT] : [])
@@ -341,8 +341,8 @@ function main(config) {
   let hasOther = false;
   for (const p of proxies) { if (p && p.name && (!ALL_RE || !ALL_RE.test(p.name))) { hasOther = true; break; } }
   const useOther = otherGroup && (hasOther || hasProviders);   // 订阅节点看不到, 填了订阅就建
-  const OTHER = "🎲其他随机";
-  const tail = countryNames.concat(useOther ? [OTHER] : []);  // 国家组 + 🎲其他随机
+  const OTHER = "🎲其他自动选择";
+  const tail = countryNames.concat(useOther ? [OTHER] : []);  // 国家组 + 🎲其他自动选择
 
   // 3) 公共片段
   const URLTEST = {
@@ -353,9 +353,9 @@ function main(config) {
   const AUTO = { "include-all": true, "exclude-type": "direct", filter: ".*" };
 
   // 4) 组成员列表
-  const ACCEL   = ["♻️全部随机", "🔗链式出口"].concat(tail);
-  const GLOBAL  = ["🌍全球加速", "🔗链式出口", "♻️全部随机"].concat(tail, ["🎯直连"]);
-  const GLOBAL_D = ["🎯直连", "🌍全球加速", "🔗链式出口", "♻️全部随机"].concat(tail);
+  const ACCEL   = ["♻️全部自动选择", "🔗链式出口"].concat(tail);
+  const GLOBAL  = ["🌍全球加速", "🔗链式出口", "♻️全部自动选择"].concat(tail, ["🎯直连"]);
+  const GLOBAL_D = ["🎯直连", "🌍全球加速", "🔗链式出口", "♻️全部自动选择"].concat(tail);
 
   // 5) select 服务组辅助
   const sel = function (name, icon, list) {
@@ -363,7 +363,7 @@ function main(config) {
     return Object.assign({ name: name, type: "select", icon: ICON + icon, proxies: list }, AUTO);
   };
 
-  // 6) 国家组 + 🎲其他随机 + ♻️全部随机
+  // 6) 国家组 + 🎲其他自动选择 + ♻️全部自动选择
   const countryGroups = custom.map(function (c) {
     return Object.assign({}, URLTEST, { name: c[0], filter: safeFilter(c[1].source) });
   }).concat(present.map(function (c) {
@@ -375,8 +375,8 @@ function main(config) {
     if (ALL_PAT) og["exclude-filter"] = safeFilter(ALL_PAT);
     countryGroups.push(og);
   }
-  countryGroups.push(Object.assign({}, URLTEST, { name: "♻️全部随机", filter: ".*" }));
-  // 🇨🇳中国随机 (隐藏): 国内地址测速
+  countryGroups.push(Object.assign({}, URLTEST, { name: "♻️全部自动选择", filter: ".*" }));
+  // 🇨🇳中国自动选择 (隐藏): 国内地址测速
   if (cnSeen) {
     countryGroups.push(Object.assign({}, URLTEST, {
       name: CN_GROUP, filter: safeFilter(CN_PAT.source),
@@ -401,10 +401,10 @@ function main(config) {
     // 链式代理: 出口 (落地) 经 dialer-proxy 走中转; 不含 🌍全球加速 防成环
     Object.assign({ name: "🔗链式出口", type: "select", icon: ICON + "chainexport.png",
       override: { "dialer-proxy": "🔗链式中转" },
-      proxies: ["♻️全部随机"].concat(tail) }, AUTO),
+      proxies: ["♻️全部自动选择"].concat(tail) }, AUTO),
     // 中转: 前置跳板
     Object.assign({ name: "🔗链式中转", type: "select", icon: ICON + "chaintransfer.png",
-      proxies: ["🌍全球加速", "♻️全部随机"].concat(tail) }, AUTO),
+      proxies: ["🌍全球加速", "♻️全部自动选择"].concat(tail) }, AUTO),
   ].concat(
     // 📥规则下载: 直连优先, 失败切 🌍全球加速
     FETCH_VIA === "fallback" ? [{
@@ -450,7 +450,7 @@ function main(config) {
 
   // 8.555) 出国组排除中国节点 (保留在 🎯直连 / 国家组 / 链式中转 / GLOBAL)
   if (CN_EXACT) {
-    const keep = new Set(["🎯直连", CN_GROUP, "GLOBAL", "🔗链式中转", OTHER].concat(countryNames));   // 🎲其他随机 已排除过
+    const keep = new Set(["🎯直连", CN_GROUP, "GLOBAL", "🔗链式中转", OTHER].concat(countryNames));   // 🎲其他自动选择 已排除过
     const cnf = safeFilter(CN_EXACT);
     for (const g of config["proxy-groups"]) {
       if (!g || !g["include-all"] || keep.has(g.name)) continue;
