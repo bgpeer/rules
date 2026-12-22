@@ -22,6 +22,8 @@ https://cdn.jsdelivr.net/gh/bgpeer/rules@main/Clashmi-fx.yaml
 https://cdn.jsdelivr.net/gh/bgpeer/rules@main/Mihomo-fx.js
 ```
 
+⚠️ 这是 JS 复写，不要加到「我的配置」里（会报 yaml: line 6 mapping values 错误）；ClashMi：核心设置→复写→右上➕→类型选 js→填链接，再在订阅配置上启用；其他客户端在「覆写/复写」处导入
+
 ---
 
 ### Sing-box
