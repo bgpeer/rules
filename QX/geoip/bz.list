@@ -37,7 +37,6 @@ IP-CIDR, 162.120.202.204/32, no-resolve
 IP-CIDR, 163.116.134.175/32, no-resolve
 IP-CIDR, 163.116.134.176/32, no-resolve
 IP-CIDR, 185.112.133.3/32, no-resolve
-IP-CIDR, 195.123.237.16/32, no-resolve
 IP-CIDR, 198.228.97.3/32, no-resolve
 IP-CIDR, 31.220.1.83/32, no-resolve
 IP-CIDR, 90.96.191.151/32, no-resolve
@@ -59,6 +58,7 @@ IP-CIDR, 140.248.44.18/31, no-resolve
 IP-CIDR, 146.75.232.6/31, no-resolve
 IP-CIDR, 146.75.248.6/31, no-resolve
 IP-CIDR, 163.116.250.92/31, no-resolve
+IP-CIDR, 69.195.191.46/31, no-resolve
 IP-CIDR, 87.81.254.160/31, no-resolve
 IP-CIDR, 94.192.64.160/31, no-resolve
 IP-CIDR, 94.192.66.160/31, no-resolve
@@ -173,6 +173,7 @@ IP6-CIDR, 2001:470:8:711::/64, no-resolve
 IP6-CIDR, 2001:470:d:557::/64, no-resolve
 IP6-CIDR, 2001:470:d:f14::/64, no-resolve
 IP6-CIDR, 2401:3620:232:2e::/64, no-resolve
+IP6-CIDR, 2605:59c7:a000:459::/64, no-resolve
 IP6-CIDR, 2606:54c1:1:3fe::/64, no-resolve
 IP6-CIDR, 2606:54c3:0:ea::/64, no-resolve
 IP6-CIDR, 2a02:26f7:c040:4000::/64, no-resolve
@@ -183,7 +184,6 @@ IP6-CIDR, 2a02:26f7:c048:4000::/64, no-resolve
 IP6-CIDR, 2a02:26f7:c049:4000::/64, no-resolve
 IP6-CIDR, 2a02:26f7:c04c:4000::/64, no-resolve
 IP6-CIDR, 2a02:26f7:c04d:4000::/64, no-resolve
-IP6-CIDR, 2a02:26f7:c050:4000::/64, no-resolve
 IP6-CIDR, 2a02:26f7:c051:4000::/64, no-resolve
 IP6-CIDR, 2a09:bac1:1400::/64, no-resolve
 IP6-CIDR, 2a09:bac1:1420::/64, no-resolve
@@ -194,12 +194,10 @@ IP6-CIDR, 2a02:26f7:c040:cfc4::/63, no-resolve
 IP6-CIDR, 2a02:26f7:c042:cfc4::/63, no-resolve
 IP6-CIDR, 2a02:26f7:c048:cfc4::/63, no-resolve
 IP6-CIDR, 2a02:26f7:c04c:cfc4::/63, no-resolve
-IP6-CIDR, 2a02:26f7:c050:cfc4::/63, no-resolve
 IP6-CIDR, 2a02:26f7:c040:cfc0::/62, no-resolve
 IP6-CIDR, 2a02:26f7:c042:cfc0::/62, no-resolve
 IP6-CIDR, 2a02:26f7:c048:cfc0::/62, no-resolve
 IP6-CIDR, 2a02:26f7:c04c:cfc0::/62, no-resolve
-IP6-CIDR, 2a02:26f7:c050:cfc0::/62, no-resolve
 IP6-CIDR, 2a0b:4e07:3:840::/60, no-resolve
 IP6-CIDR, 2620:0:876:1500::/56, no-resolve
 IP6-CIDR, 2620:0:876:6300::/56, no-resolve
@@ -231,6 +229,7 @@ IP6-CIDR, 2001:470:fe82::/48, no-resolve
 IP6-CIDR, 2607:740:6b::/48, no-resolve
 IP6-CIDR, 2607:740:76::/48, no-resolve
 IP6-CIDR, 2803:d000:ffff::/48, no-resolve
+IP6-CIDR, 2a02:26f7:c050::/48, no-resolve
 IP6-CIDR, 2a04:4e41:3614::/48, no-resolve
 IP6-CIDR, 2a04:4e41:3a19::/48, no-resolve
 IP6-CIDR, 2a04:4e41:3e13::/48, no-resolve
@@ -239,6 +238,7 @@ IP6-CIDR, 2a04:4e41:7213::/48, no-resolve
 IP6-CIDR, 2a09:a702:64::/48, no-resolve
 IP6-CIDR, 2a09:a702:a6::/48, no-resolve
 IP6-CIDR, 2a0a:6044:6741::/48, no-resolve
+IP6-CIDR, 2a13:eb40:2::/48, no-resolve
 IP6-CIDR, 2803:d000:fffc::/47, no-resolve
 IP6-CIDR, 2a0a:6044:6742::/47, no-resolve
 IP6-CIDR, 2803:d000:fff8::/46, no-resolve
