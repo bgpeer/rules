@@ -7,7 +7,6 @@ payload:
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,crashlyticsreports-pa.googleapis.com
-  - DOMAIN,dc.applicationinsights.azure.com
   - DOMAIN,dc.services.visualstudio.com
   - DOMAIN,disney.my.sentry.io
   - DOMAIN,error-tracking.megamarket.tech
@@ -16,7 +15,6 @@ payload:
   - DOMAIN,firebaselogging.googleapis.com
   - DOMAIN,incoming-telemetry.thunderbird.net
   - DOMAIN,incoming.telemetry.mozilla.org
-  - DOMAIN,live.applicationinsights.azure.com
   - DOMAIN,log-sdk.gifshow.com
   - DOMAIN,log.strm.yandex.ru
   - DOMAIN,log3-applog-hl.fqnovel.com
@@ -61,6 +59,8 @@ payload:
   - DOMAIN,stats.rustore.ru
   - DOMAIN,stats.telega.info
   - DOMAIN,stats.vk-portal.net
+  - DOMAIN,stats.wordpress.com
+  - DOMAIN,stats.wp.com
   - DOMAIN,tracing-http.megamarket.tech
   - DOMAIN,update.crashlytics.com
   - DOMAIN,web-analytics.wildberries.ru
@@ -87,8 +87,10 @@ payload:
   - DOMAIN-SUFFIX,alog.umengcloud.com
   - DOMAIN-SUFFIX,alogs.umeng.com
   - DOMAIN-SUFFIX,alogus.umeng.com
+  - DOMAIN-SUFFIX,analytics-sg.tiktok.com
   - DOMAIN-SUFFIX,analytics.163.com
   - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
+  - DOMAIN-SUFFIX,analytics.tiktok.com
   - DOMAIN-SUFFIX,analytics.vpc.duolingo.com
   - DOMAIN-SUFFIX,api-secure.amplitude.com
   - DOMAIN-SUFFIX,api-secure.eu.amplitude.com
@@ -97,6 +99,7 @@ payload:
   - DOMAIN-SUFFIX,api.amplitude.com
   - DOMAIN-SUFFIX,api.eu.amplitude.com
   - DOMAIN-SUFFIX,api2.amplitude.com
+  - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,applicationinsights.io
   - DOMAIN-SUFFIX,applicationinsights.net
   - DOMAIN-SUFFIX,applogcdn.com
@@ -104,6 +107,8 @@ payload:
   - DOMAIN-SUFFIX,appmetrica.yandex.net
   - DOMAIN-SUFFIX,appmetrica.yandex.ru
   - DOMAIN-SUFFIX,appmetrica.yango.com
+  - DOMAIN-SUFFIX,appsflyer.com
+  - DOMAIN-SUFFIX,appsflyersdk.com
   - DOMAIN-SUFFIX,apptracer.ru
   - DOMAIN-SUFFIX,aria.ms
   - DOMAIN-SUFFIX,assistant-api.amplitude.com
@@ -118,6 +123,7 @@ payload:
   - DOMAIN-SUFFIX,browser.events.data.msn.com
   - DOMAIN-SUFFIX,btrace.qq.com
   - DOMAIN-SUFFIX,bugly.qq.com
+  - DOMAIN-SUFFIX,bugsnag.com
   - DOMAIN-SUFFIX,c-adash.m.taobao.com
   - DOMAIN-SUFFIX,cafe.github.com
   - DOMAIN-SUFFIX,cdn.amplitude.com
@@ -138,6 +144,7 @@ payload:
   - DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
   - DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
   - DOMAIN-SUFFIX,data.mistat.xiaomi.com
+  - DOMAIN-SUFFIX,datayi.cn
   - DOMAIN-SUFFIX,dc-conf-o.api.leiniao.com
   - DOMAIN-SUFFIX,dc-conf-t.api.leiniao.com
   - DOMAIN-SUFFIX,dc-o.api.leiniao.com
@@ -151,15 +158,22 @@ payload:
   - DOMAIN-SUFFIX,extlog.snssdk.com
   - DOMAIN-SUFFIX,fclog.baidu.com
   - DOMAIN-SUFFIX,flurry.com
+  - DOMAIN-SUFFIX,freshmarketer.com
+  - DOMAIN-SUFFIX,getsentry.com
+  - DOMAIN-SUFFIX,gio.ren
+  - DOMAIN-SUFFIX,giocdn.com
+  - DOMAIN-SUFFIX,growin.cn
+  - DOMAIN-SUFFIX,growingio.cn
+  - DOMAIN-SUFFIX,growingio.com
   - DOMAIN-SUFFIX,gs.amplitude.com
   - DOMAIN-SUFFIX,gs.eu.amplitude.com
   - DOMAIN-SUFFIX,h-adashx.ut.ele.me
   - DOMAIN-SUFFIX,h-adashx.ut.taobao.com
   - DOMAIN-SUFFIX,h-adashx.ut.youku.com
   - DOMAIN-SUFFIX,h-adashx4yt.ut.taobao.com
+  - DOMAIN-SUFFIX,hotjar.com
   - DOMAIN-SUFFIX,htrace.wetvinfo.com
   - DOMAIN-SUFFIX,ifacelog.iqiyi.com
-  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
   - DOMAIN-SUFFIX,insights-collector.gog.com
   - DOMAIN-SUFFIX,lab.amplitude.com
   - DOMAIN-SUFFIX,lab.eu.amplitude.com
@@ -176,6 +190,7 @@ payload:
   - DOMAIN-SUFFIX,logs.amap.com
   - DOMAIN-SUFFIX,logupdate.avlyun.sec.miui.com
   - DOMAIN-SUFFIX,lstat.youku.com
+  - DOMAIN-SUFFIX,luckyorange.com
   - DOMAIN-SUFFIX,m-adash.m.taobao.com
   - DOMAIN-SUFFIX,mbdlog.iqiyi.com
   - DOMAIN-SUFFIX,mc.yandex.ru
@@ -188,6 +203,7 @@ payload:
   - DOMAIN-SUFFIX,mmstat.com
   - DOMAIN-SUFFIX,monitor.music.qq.com
   - DOMAIN-SUFFIX,monitor.uu.qq.com
+  - DOMAIN-SUFFIX,mouseflow.com
   - DOMAIN-SUFFIX,mtrace.qq.com
   - DOMAIN-SUFFIX,nelreports.net
   - DOMAIN-SUFFIX,p-log.ykimg.com
@@ -207,8 +223,15 @@ payload:
   - DOMAIN-SUFFIX,rmonitor.qq.com
   - DOMAIN-SUFFIX,s-adashx.ut.youku.com
   - DOMAIN-SUFFIX,sbeacon.sina.com.cn
+  - DOMAIN-SUFFIX,segment.com
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,segmenthub.com
+  - DOMAIN-SUFFIX,segmentify.com
+  - DOMAIN-SUFFIX,sentry-cdn.com
   - DOMAIN-SUFFIX,sentry.d.mi.com
   - DOMAIN-SUFFIX,sentry.d.xiaomi.net
+  - DOMAIN-SUFFIX,sentry.dev
+  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,sentry.music.163.com
   - DOMAIN-SUFFIX,shuqistat.com
   - DOMAIN-SUFFIX,slog.sina.cn

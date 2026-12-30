@@ -9,6 +9,7 @@ payload:
   - DOMAIN,adblogger.vk.ru
   - DOMAIN,adeventtracker.spotify.com
   - DOMAIN,adfstat.yandex.ru
+  - DOMAIN,ads-api.twitter.com
   - DOMAIN,ads-gate.wildberries.ru
   - DOMAIN,ads-img.mozilla.org
   - DOMAIN,ads-integration.rustore.ru
@@ -82,7 +83,6 @@ payload:
   - DOMAIN,copilot-telemetry-service.githubusercontent.com
   - DOMAIN,copilot-telemetry.githubusercontent.com
   - DOMAIN,crashlyticsreports-pa.googleapis.com
-  - DOMAIN,dc.applicationinsights.azure.com
   - DOMAIN,dc.services.visualstudio.com
   - DOMAIN,disney.my.sentry.io
   - DOMAIN,error-tracking.megamarket.tech
@@ -93,7 +93,6 @@ payload:
   - DOMAIN,incoming-telemetry.thunderbird.net
   - DOMAIN,incoming.telemetry.mozilla.org
   - DOMAIN,informer.yandex.ru
-  - DOMAIN,live.applicationinsights.azure.com
   - DOMAIN,log-sdk.gifshow.com
   - DOMAIN,log.strm.yandex.ru
   - DOMAIN,log3-applog-hl.fqnovel.com
@@ -158,6 +157,8 @@ payload:
   - DOMAIN,stats.rustore.ru
   - DOMAIN,stats.telega.info
   - DOMAIN,stats.vk-portal.net
+  - DOMAIN,stats.wordpress.com
+  - DOMAIN,stats.wp.com
   - DOMAIN,t.mail.ru
   - DOMAIN,target.vk.com
   - DOMAIN,top-staging.mail.ru
@@ -258,8 +259,10 @@ payload:
   - DOMAIN-SUFFIX,ads-api-o.api.leiniao.com
   - DOMAIN-SUFFIX,ads-api-t.my7v.com
   - DOMAIN-SUFFIX,ads-api.duolingo.com
+  - DOMAIN-SUFFIX,ads-api.tiktok.com
   - DOMAIN-SUFFIX,ads-o.res.leiniao.com
   - DOMAIN-SUFFIX,ads-pixiv.net
+  - DOMAIN-SUFFIX,ads-sg.tiktok.com
   - DOMAIN-SUFFIX,ads-twitter.com
   - DOMAIN-SUFFIX,ads-union.jd.com
   - DOMAIN-SUFFIX,ads-uo.api.leiniao.com
@@ -272,6 +275,7 @@ payload:
   - DOMAIN-SUFFIX,ads.service.kugou.com
   - DOMAIN-SUFFIX,ads.sina.com
   - DOMAIN-SUFFIX,ads.sohu.com
+  - DOMAIN-SUFFIX,ads.tiktok.com
   - DOMAIN-SUFFIX,ads.trafficjunky.net
   - DOMAIN-SUFFIX,ads.uc.cn
   - DOMAIN-SUFFIX,ads.union.jd.com
@@ -347,6 +351,7 @@ payload:
   - DOMAIN-SUFFIX,an.yandex.ru
   - DOMAIN-SUFFIX,analytics-alv.google.com
   - DOMAIN-SUFFIX,analytics-data.io
+  - DOMAIN-SUFFIX,analytics-sg.tiktok.com
   - DOMAIN-SUFFIX,analytics.163.com
   - DOMAIN-SUFFIX,analytics.cloud.unity3d.com
   - DOMAIN-SUFFIX,analytics.facebook.com
@@ -368,6 +373,7 @@ payload:
   - DOMAIN-SUFFIX,app-measurement-cn.com
   - DOMAIN-SUFFIX,app-measurement.com
   - DOMAIN-SUFFIX,apple.www.letv.com
+  - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,applicationinsights.io
   - DOMAIN-SUFFIX,applicationinsights.net
   - DOMAIN-SUFFIX,applogcdn.com
@@ -377,6 +383,7 @@ payload:
   - DOMAIN-SUFFIX,appmetrica.yandex.net
   - DOMAIN-SUFFIX,appmetrica.yandex.ru
   - DOMAIN-SUFFIX,appmetrica.yango.com
+  - DOMAIN-SUFFIX,appsflyer.com
   - DOMAIN-SUFFIX,appsflyersdk.com
   - DOMAIN-SUFFIX,apptracer.ru
   - DOMAIN-SUFFIX,ar.umeng.com
@@ -411,6 +418,7 @@ payload:
   - DOMAIN-SUFFIX,bs.yandex.ru
   - DOMAIN-SUFFIX,btrace.qq.com
   - DOMAIN-SUFFIX,bugly.qq.com
+  - DOMAIN-SUFFIX,bugsnag.com
   - DOMAIN-SUFFIX,byteadverts.com
   - DOMAIN-SUFFIX,bzclk.baidu.com
   - DOMAIN-SUFFIX,c-adash.m.taobao.com
@@ -468,6 +476,7 @@ payload:
   - DOMAIN-SUFFIX,data.mistat.intl.xiaomi.com
   - DOMAIN-SUFFIX,data.mistat.rus.xiaomi.com
   - DOMAIN-SUFFIX,data.mistat.xiaomi.com
+  - DOMAIN-SUFFIX,datayi.cn
   - DOMAIN-SUFFIX,dc-conf-o.api.leiniao.com
   - DOMAIN-SUFFIX,dc-conf-t.api.leiniao.com
   - DOMAIN-SUFFIX,dc-o.api.leiniao.com
@@ -520,6 +529,7 @@ payload:
   - DOMAIN-SUFFIX,fourier.taobao.com
   - DOMAIN-SUFFIX,fout.jp
   - DOMAIN-SUFFIX,fpb.sohu.com
+  - DOMAIN-SUFFIX,freshmarketer.com
   - DOMAIN-SUFFIX,g.163.com
   - DOMAIN-SUFFIX,g.click.taobao.com
   - DOMAIN-SUFFIX,g.mindbox.ru
@@ -528,7 +538,10 @@ payload:
   - DOMAIN-SUFFIX,gdt.qq.com
   - DOMAIN-SUFFIX,gdtimg.com
   - DOMAIN-SUFFIX,gemini.yahoo.com
+  - DOMAIN-SUFFIX,getsentry.com
   - DOMAIN-SUFFIX,gia.jd.com
+  - DOMAIN-SUFFIX,gio.ren
+  - DOMAIN-SUFFIX,giocdn.com
   - DOMAIN-SUFFIX,gmossp-sp.jp
   - DOMAIN-SUFFIX,go2.global
   - DOMAIN-SUFFIX,google-analytics-cn.com
@@ -555,6 +568,9 @@ payload:
   - DOMAIN-SUFFIX,gozendata.com
   - DOMAIN-SUFFIX,graph-fallback.instagram.com
   - DOMAIN-SUFFIX,graph.instagram.com
+  - DOMAIN-SUFFIX,growin.cn
+  - DOMAIN-SUFFIX,growingio.cn
+  - DOMAIN-SUFFIX,growingio.com
   - DOMAIN-SUFFIX,gs.amplitude.com
   - DOMAIN-SUFFIX,gs.eu.amplitude.com
   - DOMAIN-SUFFIX,guanggaoad.youku.com
@@ -568,6 +584,7 @@ payload:
   - DOMAIN-SUFFIX,hao123union.baidu.com
   - DOMAIN-SUFFIX,hm.baidu.com
   - DOMAIN-SUFFIX,hmma.baidu.com
+  - DOMAIN-SUFFIX,hotjar.com
   - DOMAIN-SUFFIX,hq-tracking.qq.com
   - DOMAIN-SUFFIX,htrace.wetvinfo.com
   - DOMAIN-SUFFIX,hubcloud.com.cn
@@ -591,7 +608,6 @@ payload:
   - DOMAIN-SUFFIX,imgstat.baidu.com
   - DOMAIN-SUFFIX,imp.go.sohu.com
   - DOMAIN-SUFFIX,impact-ad.jp
-  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
   - DOMAIN-SUFFIX,inner-active.mobi
   - DOMAIN-SUFFIX,innovid.com
   - DOMAIN-SUFFIX,insights-collector.gog.com
@@ -639,6 +655,7 @@ payload:
   - DOMAIN-SUFFIX,lstat.youku.com
   - DOMAIN-SUFFIX,lu.sogou.com
   - DOMAIN-SUFFIX,lu.sogoucdn.com
+  - DOMAIN-SUFFIX,luckyorange.com
   - DOMAIN-SUFFIX,m-adash.m.taobao.com
   - DOMAIN-SUFFIX,m.aty.sohu.com
   - DOMAIN-SUFFIX,mail-ads.google.com
@@ -676,6 +693,7 @@ payload:
   - DOMAIN-SUFFIX,monitor.uu.qq.com
   - DOMAIN-SUFFIX,mopub.com
   - DOMAIN-SUFFIX,mountain.zhidao.baidu.com
+  - DOMAIN-SUFFIX,mouseflow.com
   - DOMAIN-SUFFIX,mpush.qq.com
   - DOMAIN-SUFFIX,ms.dzen.ru
   - DOMAIN-SUFFIX,ms.vk.com
@@ -779,9 +797,16 @@ payload:
   - DOMAIN-SUFFIX,sbermarketing.ru
   - DOMAIN-SUFFIX,sclick.baidu.com
   - DOMAIN-SUFFIX,sdkclick.mobile.sina.cn
+  - DOMAIN-SUFFIX,segment.com
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,segmenthub.com
+  - DOMAIN-SUFFIX,segmentify.com
   - DOMAIN-SUFFIX,sensors.umetrip.com.cn
+  - DOMAIN-SUFFIX,sentry-cdn.com
   - DOMAIN-SUFFIX,sentry.d.mi.com
   - DOMAIN-SUFFIX,sentry.d.xiaomi.net
+  - DOMAIN-SUFFIX,sentry.dev
+  - DOMAIN-SUFFIX,sentry.io
   - DOMAIN-SUFFIX,sentry.music.163.com
   - DOMAIN-SUFFIX,serving-sys.com
   - DOMAIN-SUFFIX,sf3-ttcdn-tos.pstatp.com
@@ -803,7 +828,6 @@ payload:
   - DOMAIN-SUFFIX,stat.m.jd.com
   - DOMAIN-SUFFIX,stat.y.qq.com
   - DOMAIN-SUFFIX,stat.youku.com
-  - DOMAIN-SUFFIX,static.hotjar.com
   - DOMAIN-SUFFIX,static.javhd.com
   - DOMAIN-SUFFIX,static.sensorsdata.cn
   - DOMAIN-SUFFIX,statis.api.3g.youku.com

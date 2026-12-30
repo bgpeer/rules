@@ -8,6 +8,7 @@ HOST, adblogger.vk.com
 HOST, adblogger.vk.ru
 HOST, adeventtracker.spotify.com
 HOST, adfstat.yandex.ru
+HOST, ads-api.twitter.com
 HOST, ads-gate.wildberries.ru
 HOST, ads-img.mozilla.org
 HOST, ads-integration.rustore.ru
@@ -81,7 +82,6 @@ HOST, click.rustore.ru
 HOST, copilot-telemetry-service.githubusercontent.com
 HOST, copilot-telemetry.githubusercontent.com
 HOST, crashlyticsreports-pa.googleapis.com
-HOST, dc.applicationinsights.azure.com
 HOST, dc.services.visualstudio.com
 HOST, disney.my.sentry.io
 HOST, error-tracking.megamarket.tech
@@ -92,7 +92,6 @@ HOST, google-analytics-suite.ozon.ru
 HOST, incoming-telemetry.thunderbird.net
 HOST, incoming.telemetry.mozilla.org
 HOST, informer.yandex.ru
-HOST, live.applicationinsights.azure.com
 HOST, log-sdk.gifshow.com
 HOST, log.strm.yandex.ru
 HOST, log3-applog-hl.fqnovel.com
@@ -157,6 +156,8 @@ HOST, stats.dev.telega.info
 HOST, stats.rustore.ru
 HOST, stats.telega.info
 HOST, stats.vk-portal.net
+HOST, stats.wordpress.com
+HOST, stats.wp.com
 HOST, t.mail.ru
 HOST, target.vk.com
 HOST, top-staging.mail.ru
@@ -257,8 +258,10 @@ HOST-SUFFIX, adpm.app.qq.com
 HOST-SUFFIX, ads-api-o.api.leiniao.com
 HOST-SUFFIX, ads-api-t.my7v.com
 HOST-SUFFIX, ads-api.duolingo.com
+HOST-SUFFIX, ads-api.tiktok.com
 HOST-SUFFIX, ads-o.res.leiniao.com
 HOST-SUFFIX, ads-pixiv.net
+HOST-SUFFIX, ads-sg.tiktok.com
 HOST-SUFFIX, ads-twitter.com
 HOST-SUFFIX, ads-union.jd.com
 HOST-SUFFIX, ads-uo.api.leiniao.com
@@ -271,6 +274,7 @@ HOST-SUFFIX, ads.sber.ru
 HOST-SUFFIX, ads.service.kugou.com
 HOST-SUFFIX, ads.sina.com
 HOST-SUFFIX, ads.sohu.com
+HOST-SUFFIX, ads.tiktok.com
 HOST-SUFFIX, ads.trafficjunky.net
 HOST-SUFFIX, ads.uc.cn
 HOST-SUFFIX, ads.union.jd.com
@@ -346,6 +350,7 @@ HOST-SUFFIX, amazon-adsystem.com
 HOST-SUFFIX, an.yandex.ru
 HOST-SUFFIX, analytics-alv.google.com
 HOST-SUFFIX, analytics-data.io
+HOST-SUFFIX, analytics-sg.tiktok.com
 HOST-SUFFIX, analytics.163.com
 HOST-SUFFIX, analytics.cloud.unity3d.com
 HOST-SUFFIX, analytics.facebook.com
@@ -367,6 +372,7 @@ HOST-SUFFIX, app-analytics-services.com
 HOST-SUFFIX, app-measurement-cn.com
 HOST-SUFFIX, app-measurement.com
 HOST-SUFFIX, apple.www.letv.com
+HOST-SUFFIX, applicationinsights.azure.com
 HOST-SUFFIX, applicationinsights.io
 HOST-SUFFIX, applicationinsights.net
 HOST-SUFFIX, applogcdn.com
@@ -376,6 +382,7 @@ HOST-SUFFIX, appmetrica.yandex.com
 HOST-SUFFIX, appmetrica.yandex.net
 HOST-SUFFIX, appmetrica.yandex.ru
 HOST-SUFFIX, appmetrica.yango.com
+HOST-SUFFIX, appsflyer.com
 HOST-SUFFIX, appsflyersdk.com
 HOST-SUFFIX, apptracer.ru
 HOST-SUFFIX, ar.umeng.com
@@ -410,6 +417,7 @@ HOST-SUFFIX, browser.events.data.msn.com
 HOST-SUFFIX, bs.yandex.ru
 HOST-SUFFIX, btrace.qq.com
 HOST-SUFFIX, bugly.qq.com
+HOST-SUFFIX, bugsnag.com
 HOST-SUFFIX, byteadverts.com
 HOST-SUFFIX, bzclk.baidu.com
 HOST-SUFFIX, c-adash.m.taobao.com
@@ -467,6 +475,7 @@ HOST-SUFFIX, data.mistat.india.xiaomi.com
 HOST-SUFFIX, data.mistat.intl.xiaomi.com
 HOST-SUFFIX, data.mistat.rus.xiaomi.com
 HOST-SUFFIX, data.mistat.xiaomi.com
+HOST-SUFFIX, datayi.cn
 HOST-SUFFIX, dc-conf-o.api.leiniao.com
 HOST-SUFFIX, dc-conf-t.api.leiniao.com
 HOST-SUFFIX, dc-o.api.leiniao.com
@@ -519,6 +528,7 @@ HOST-SUFFIX, flurry.com
 HOST-SUFFIX, fourier.taobao.com
 HOST-SUFFIX, fout.jp
 HOST-SUFFIX, fpb.sohu.com
+HOST-SUFFIX, freshmarketer.com
 HOST-SUFFIX, g.163.com
 HOST-SUFFIX, g.click.taobao.com
 HOST-SUFFIX, g.mindbox.ru
@@ -527,7 +537,10 @@ HOST-SUFFIX, g3.letv.com
 HOST-SUFFIX, gdt.qq.com
 HOST-SUFFIX, gdtimg.com
 HOST-SUFFIX, gemini.yahoo.com
+HOST-SUFFIX, getsentry.com
 HOST-SUFFIX, gia.jd.com
+HOST-SUFFIX, gio.ren
+HOST-SUFFIX, giocdn.com
 HOST-SUFFIX, gmossp-sp.jp
 HOST-SUFFIX, go2.global
 HOST-SUFFIX, google-analytics-cn.com
@@ -554,6 +567,9 @@ HOST-SUFFIX, googlevads-cn.com
 HOST-SUFFIX, gozendata.com
 HOST-SUFFIX, graph-fallback.instagram.com
 HOST-SUFFIX, graph.instagram.com
+HOST-SUFFIX, growin.cn
+HOST-SUFFIX, growingio.cn
+HOST-SUFFIX, growingio.com
 HOST-SUFFIX, gs.amplitude.com
 HOST-SUFFIX, gs.eu.amplitude.com
 HOST-SUFFIX, guanggaoad.youku.com
@@ -567,6 +583,7 @@ HOST-SUFFIX, h2tcbox.baidu.com
 HOST-SUFFIX, hao123union.baidu.com
 HOST-SUFFIX, hm.baidu.com
 HOST-SUFFIX, hmma.baidu.com
+HOST-SUFFIX, hotjar.com
 HOST-SUFFIX, hq-tracking.qq.com
 HOST-SUFFIX, htrace.wetvinfo.com
 HOST-SUFFIX, hubcloud.com.cn
@@ -590,7 +607,6 @@ HOST-SUFFIX, imglnkd.com
 HOST-SUFFIX, imgstat.baidu.com
 HOST-SUFFIX, imp.go.sohu.com
 HOST-SUFFIX, impact-ad.jp
-HOST-SUFFIX, in.applicationinsights.azure.com
 HOST-SUFFIX, inner-active.mobi
 HOST-SUFFIX, innovid.com
 HOST-SUFFIX, insights-collector.gog.com
@@ -638,6 +654,7 @@ HOST-SUFFIX, lqc006.com
 HOST-SUFFIX, lstat.youku.com
 HOST-SUFFIX, lu.sogou.com
 HOST-SUFFIX, lu.sogoucdn.com
+HOST-SUFFIX, luckyorange.com
 HOST-SUFFIX, m-adash.m.taobao.com
 HOST-SUFFIX, m.aty.sohu.com
 HOST-SUFFIX, mail-ads.google.com
@@ -675,6 +692,7 @@ HOST-SUFFIX, monitor.music.qq.com
 HOST-SUFFIX, monitor.uu.qq.com
 HOST-SUFFIX, mopub.com
 HOST-SUFFIX, mountain.zhidao.baidu.com
+HOST-SUFFIX, mouseflow.com
 HOST-SUFFIX, mpush.qq.com
 HOST-SUFFIX, ms.dzen.ru
 HOST-SUFFIX, ms.vk.com
@@ -778,9 +796,16 @@ HOST-SUFFIX, sbeacon.sina.com.cn
 HOST-SUFFIX, sbermarketing.ru
 HOST-SUFFIX, sclick.baidu.com
 HOST-SUFFIX, sdkclick.mobile.sina.cn
+HOST-SUFFIX, segment.com
+HOST-SUFFIX, segment.io
+HOST-SUFFIX, segmenthub.com
+HOST-SUFFIX, segmentify.com
 HOST-SUFFIX, sensors.umetrip.com.cn
+HOST-SUFFIX, sentry-cdn.com
 HOST-SUFFIX, sentry.d.mi.com
 HOST-SUFFIX, sentry.d.xiaomi.net
+HOST-SUFFIX, sentry.dev
+HOST-SUFFIX, sentry.io
 HOST-SUFFIX, sentry.music.163.com
 HOST-SUFFIX, serving-sys.com
 HOST-SUFFIX, sf3-ttcdn-tos.pstatp.com
@@ -802,7 +827,6 @@ HOST-SUFFIX, ssp.api.tappx.com
 HOST-SUFFIX, stat.m.jd.com
 HOST-SUFFIX, stat.y.qq.com
 HOST-SUFFIX, stat.youku.com
-HOST-SUFFIX, static.hotjar.com
 HOST-SUFFIX, static.javhd.com
 HOST-SUFFIX, static.sensorsdata.cn
 HOST-SUFFIX, statis.api.3g.youku.com

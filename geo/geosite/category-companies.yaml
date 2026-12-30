@@ -187,7 +187,6 @@ payload:
   - DOMAIN,cstat.cdn-apple.com
   - DOMAIN,ctldl.windowsupdate.com
   - DOMAIN,dartsearch-cn.net
-  - DOMAIN,dc.applicationinsights.azure.com
   - DOMAIN,dc.services.visualstudio.com
   - DOMAIN,dc1-cert.ksn.kaspersky-labs.com
   - DOMAIN,dc1-file.ksn.kaspersky-labs.com
@@ -197,6 +196,7 @@ payload:
   - DOMAIN,dd-cdn.origin-apple.com.akadns.net
   - DOMAIN,dejavu.apple.com
   - DOMAIN,developer.microsoft.com
+  - DOMAIN,device-config.pcms.apple.com
   - DOMAIN,devimages-cdn.apple.com
   - DOMAIN,devstreaming-cdn.apple.com
   - DOMAIN,dg-meta.video.google.com
@@ -377,7 +377,6 @@ payload:
   - DOMAIN,ksn-verdict.geoksn.kaspersky.com
   - DOMAIN,lex.download.prss.microsoft.com
   - DOMAIN,lexuat.download.prss.microsoft.com
-  - DOMAIN,live.applicationinsights.azure.com
   - DOMAIN,log.strm.yandex.ru
   - DOMAIN,maps.apple.com
   - DOMAIN,mbs.download.prss.microsoft.com
@@ -1482,6 +1481,7 @@ payload:
   - DOMAIN-SUFFIX,applezh.com
   - DOMAIN-SUFFIX,applf.com
   - DOMAIN-SUFFIX,applfe.com
+  - DOMAIN-SUFFIX,applicationinsights.azure.com
   - DOMAIN-SUFFIX,applicationinsights.io
   - DOMAIN-SUFFIX,applicationinsights.net
   - DOMAIN-SUFFIX,applle.com
@@ -1839,6 +1839,7 @@ payload:
   - DOMAIN-SUFFIX,azurecosmosdb.net
   - DOMAIN-SUFFIX,azurecr-test.cn
   - DOMAIN-SUFFIX,azurecr.cn
+  - DOMAIN-SUFFIX,azurecr.io
   - DOMAIN-SUFFIX,azuredatabricks.net
   - DOMAIN-SUFFIX,azuredevopslaunch.com
   - DOMAIN-SUFFIX,azuredigitaltwin.com
@@ -4002,6 +4003,7 @@ payload:
   - DOMAIN-SUFFIX,google-syndication.com
   - DOMAIN-SUFFIX,google.ad
   - DOMAIN-SUFFIX,google.ae
+  - DOMAIN-SUFFIX,google.ai
   - DOMAIN-SUFFIX,google.al
   - DOMAIN-SUFFIX,google.am
   - DOMAIN-SUFFIX,google.as
@@ -4733,7 +4735,6 @@ payload:
   - DOMAIN-SUFFIX,impermium.com
   - DOMAIN-SUFFIX,imstagram.com
   - DOMAIN-SUFFIX,imtagram.com
-  - DOMAIN-SUFFIX,in.applicationinsights.azure.com
   - DOMAIN-SUFFIX,inbox.ru
   - DOMAIN-SUFFIX,indiaipad.com
   - DOMAIN-SUFFIX,infoq.jp
@@ -4800,6 +4801,7 @@ payload:
   - DOMAIN-SUFFIX,instaplayer.net
   - DOMAIN-SUFFIX,instastyle.tv
   - DOMAIN-SUFFIX,instgram.com
+  - DOMAIN-SUFFIX,int-azure-api.net
   - DOMAIN-SUFFIX,intagram.com
   - DOMAIN-SUFFIX,intagrm.com
   - DOMAIN-SUFFIX,intc.com
@@ -7052,6 +7054,8 @@ payload:
   - DOMAIN-SUFFIX,sun.com
   - DOMAIN-SUFFIX,sundanceignite2016.com
   - DOMAIN-SUFFIX,sundayready.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,supersrv.de
   - DOMAIN-SUFFIX,support-uber.com
   - DOMAIN-SUFFIX,supportfacebook.com
@@ -7626,6 +7630,7 @@ payload:
   - DOMAIN-SUFFIX,wifiman.com
   - DOMAIN-SUFFIX,windows
   - DOMAIN-SUFFIX,windows-int.net
+  - DOMAIN-SUFFIX,windows-ppe.net
   - DOMAIN-SUFFIX,windows.com
   - DOMAIN-SUFFIX,windows.net
   - DOMAIN-SUFFIX,windows.nl
@@ -8264,5 +8269,6 @@ payload:
   - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)$
   - DOMAIN-REGEX,.+\.awsdns-cn-[0-9][a-e0-9]\.cn$
   - DOMAIN-REGEX,^ewcdn[0-9]+\.nowe\.com$
+  - DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$
   - DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$
